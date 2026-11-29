@@ -1,5 +1,5 @@
 {
-  "version": "12.5",
-  "build": 125,
-  "description": "LM CRT H4 MOBILEAPP · 14 mercati · CRT 2 M5 fuori e 2 dentro solo chiusure · H4 madre se inside · filtro struttura OFF iniziale · trailing OFF iniziale e TP% bridge con TP 55% H4 modificabile · etichette con nome broker esatto · scanner H24 nel cBot e App attiva mentre aperta · operazioni manuali da app"
+  "version": "12.6",
+  "build": 126,
+  "description": "LM CRT H4 MOBILEAPP · 14 mercati · CRT 2 M5 fuori e 2 dentro solo chiusure · H4 madre se inside · filtro struttura OFF iniziale · trailing OFF iniziale e TP% bridge con TP 55% H4 modificabile · etichette con nome broker esatto · scanner H24 nel cBot e App attiva mentre aperta · operazioni manuali da app · Trend Matrix Classic EMA 9/21 indipendente, 12 simboli, H1/M30/M15/M5/M1, sola analisi"
 }
