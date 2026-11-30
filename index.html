@@ -246,7 +246,7 @@
  <summary>▥ LM TREND MATRIX <span style="font-size:10px;color:#91a0b4">EMA 9/21</span></summary>
  <div class="mxSub">Classifica indipendente CRT · H1 60% / M15 40% · solo analisi su barre chiuse · 12 strumenti</div>
  <div class="mxScroll"><table aria-label="Classifica Trend Matrix"><colgroup><col style="width:6%"><col style="width:31%"><col span="5" style="width:9%"><col style="width:18%"></colgroup><thead><tr><th>#</th><th>SIMBOLO</th><th>H1</th><th>M30</th><th>M15</th><th>M5</th><th>M1</th><th>FORZA</th></tr></thead><tbody id="lmMatrixRows"></tbody></table></div>
- <div id="lmMatrixNavStatus" role="status" aria-live="polite">Tocca il simbolo per aprirlo in cTrader.</div><div class="mxFoot" id="lmMatrixStatus" role="status">Apri per caricare i dati del broker.</div>
+ <div id="lmMatrixNavStatus" role="status" aria-live="polite">Tocca il simbolo per aprire subito il grafico M5.</div><div class="mxFoot" id="lmMatrixStatus" role="status">Apri per caricare i dati del broker.</div>
  <div class="mxFoot">▲ BUY · ▼ SELL · ● debole/neutro · — dati mancanti · * storico da verificare. Il punteggio non è una probabilità di successo.</div>
  <button type="button" class="mxBtn" id="lmMatrixRefresh">↻ AGGIORNA MATRIX</button>
 </details>
@@ -269,12 +269,12 @@
  <span id="crtSoundStatus" role="status" aria-live="polite">Tocca ATTIVA SUONI per ascoltare un avviso alla conferma CRT. La MobileApp deve rimanere aperta.</span>
 </div>
 <div class="scoreFilter" id="scoreFilterPanel" hidden aria-hidden="true" style="display:none!important"><span id="scoreFilterLabel">Mostra punteggi da</span><div class="filterWrap"><button id="minScoreToggle" type="button" class="filterToggle" aria-labelledby="scoreFilterLabel minScoreToggle" aria-expanded="false" aria-controls="minScoreMenu">0 — Tutti ▾</button><div id="minScoreMenu" class="filterMenu" hidden role="group" aria-label="Punteggio minimo"><button class="filterChoice" type="button" data-minimum="0" data-active="1">0 — Tutti</button><button class="filterChoice" type="button" data-minimum="40">40 — Moderati e forti</button><button class="filterChoice" type="button" data-minimum="60">60 — Solo forti</button><button class="filterChoice" type="button" data-minimum="80">80 — Molto forti</button></div></div></div>
-<div id="autoScanInfo" class="liveRefresh" role="status" aria-live="polite">AUTO M5 · avvio scanner</div><div id="lmCrtNavStatus" role="status" aria-live="polite">Tocca il nome del simbolo per aprirlo in cTrader.</div><div id="ranking">Collegamento dati cTrader…</div></section>
+<div id="autoScanInfo" class="liveRefresh" role="status" aria-live="polite">AUTO M5 · avvio scanner</div><div id="lmCrtNavStatus" role="status" aria-live="polite">Tocca il nome del simbolo per aprire il grafico M5.</div><div id="ranking">Collegamento dati cTrader…</div></section>
 <section class="panel gold" id="trendGraphSection"><div class="graphHead"><h2>GRAFICO PREZZO</h2><span id="graphSymbol">Seleziona un simbolo</span></div><svg id="trendChart" viewBox="0 0 730 300" role="img" aria-label="Grafico delle candele su dati del broker" preserveAspectRatio="xMidYMid meet"><text x="20" y="155" fill="#91a0b4" font-size="15">In attesa delle barre del broker</text></svg><div class="chartLegend"><span>Movimento del prezzo · cTrader</span></div></section>
 <section class="panel"><h2>CONFIGURAZIONE RAPIDA</h2><div class="bar"><label>LOTTO<input id="globalLot" type="number" inputmode="decimal" min="0.001" step="0.01" value="0.01" /></label><label>SL MAX €<input id="globalSl" type="number" inputmode="decimal" min="0.5" step="0.5" value="10" /></label><label>TP H4 %<input id="globalTpPercent" type="number" inputmode="decimal" min="1" max="100" step="1" value="55" title="Target TP% verso il lato opposto del range H4" /></label><label>TRAIL<input type="hidden" id="globalTrail" value="OFF"><button class="trailPickerBtn" type="button" id="globalTrailBtn" data-trail-open="global" data-value="OFF">OFF ▾</button></label></div><div class="engineBox"><strong>CHI GESTISCE IL TRAILING?</strong><button type="button" id="engineToggle">NATIVO · BROKER ▾</button><p id="engineDescription">Nativo: il broker gestisce il trailing anche a MobileApp chiusa. Premi per scegliere il cBot.</p><p id="engineMemoryNote" class="small" role="status" aria-live="polite">Carico la modalità salvata…</p></div>
 <div class="small" style="padding-top:8px">Per il cBot locale o Cloud l’ordine partirà con SL reale e trailing nativo OFF; il cBot dev’essere già avviato sullo stesso conto.</div></section>
 <section class="panel"><h2>STATO E DETTAGLI</h2><div id="notice">Solo dati reali dal broker. Nessun punteggio inventato.</div><div id="details" class="small">Seleziona un mercato e premi GRAFICO per vedere il prezzo.</div><button type="button" id="scan">↻ AGGIORNA CLASSIFICA</button></section>
-<footer class="foot">Versione 12.8 · CRT H4/M5 + Trend Matrix · MobileApp allineata cBot v4.36 · DUAL ENGINE H4/M5: classifica per avvicinamento e conferme, linee ultima H4; MARKET CONTEXT PRO D1/H4 e ostacoli di prezzo, contesto informativo indipendente da ingresso M5; supporto esecuzione con lato Bid/Ask LIVE e conferma esplicita quando lo spread manca; ripristino feed Bid/Ask con gap senza scartare prezzi nuovi e diagnostica, rilevazione SL da eventi cTrader annidati con correlazione ordine, SL richiesto distinto da confermato; SL reale confermato all'apertura tramite evento cTrader e rilevamento avanzamento SL, conversione SL con singolo lato live EURUSD Bid o inverso Ask, prezzi simbolo e cambio separati, warm-up EURUSD e diagnostica FX, controllo nuova versione e ricarica anti-cache su URL originale, preparazione ticket ottimizzata, avanzamento controlli e timeout, conferme broker corrette e anti duplicazione ordine, recupero automatico Bid/Ask con stream cTrader, spread sincronizzato al ticket; SL EUR CFD su dati broker, ordini manuali da SEGNALI M5 CONFERMATI con lotto/SL/trail e controllo segnale, controllo broker tradingMode corretto e diagnosticato; vista SEGNALI M5 indipendente dalla forza, filtro ingresso senza R:R, nuova ripartenza M5, volumi calibrati, M5 neutrale durante pullback, taratura ingressi, AUTO M5 + quote LIVE, opportunità M5 ATTENDI/PREPARATI/INGRESSO CONFERMATO, Volumi M5 informativi, monitor movimenti SL (non conferma Cloud), scelta trailing memorizzata, spread BUONO/MEDIO/ALTO informativo, trailing NATIVO broker o CBOT locale/Cloud selezionabile. CBOT non rilevabile automaticamente: verificare l’istanza prima di operare. Testare su DEMO.</footer>
+<footer class="foot">Versione 12.9 · CRT H4/M5 + Trend Matrix · MobileApp allineata cBot v4.36 · DUAL ENGINE H4/M5: classifica per avvicinamento e conferme, linee ultima H4; MARKET CONTEXT PRO D1/H4 e ostacoli di prezzo, contesto informativo indipendente da ingresso M5; supporto esecuzione con lato Bid/Ask LIVE e conferma esplicita quando lo spread manca; ripristino feed Bid/Ask con gap senza scartare prezzi nuovi e diagnostica, rilevazione SL da eventi cTrader annidati con correlazione ordine, SL richiesto distinto da confermato; SL reale confermato all'apertura tramite evento cTrader e rilevamento avanzamento SL, conversione SL con singolo lato live EURUSD Bid o inverso Ask, prezzi simbolo e cambio separati, warm-up EURUSD e diagnostica FX, controllo nuova versione e ricarica anti-cache su URL originale, preparazione ticket ottimizzata, avanzamento controlli e timeout, conferme broker corrette e anti duplicazione ordine, recupero automatico Bid/Ask con stream cTrader, spread sincronizzato al ticket; SL EUR CFD su dati broker, ordini manuali da SEGNALI M5 CONFERMATI con lotto/SL/trail e controllo segnale, controllo broker tradingMode corretto e diagnosticato; vista SEGNALI M5 indipendente dalla forza, filtro ingresso senza R:R, nuova ripartenza M5, volumi calibrati, M5 neutrale durante pullback, taratura ingressi, AUTO M5 + quote LIVE, opportunità M5 ATTENDI/PREPARATI/INGRESSO CONFERMATO, Volumi M5 informativi, monitor movimenti SL (non conferma Cloud), scelta trailing memorizzata, spread BUONO/MEDIO/ALTO informativo, trailing NATIVO broker o CBOT locale/Cloud selezionabile. CBOT non rilevabile automaticamente: verificare l’istanza prima di operare. Testare su DEMO.</footer>
 </main>
 <dialog id="crtConfirmDialog" aria-labelledby="crtConfirmDialogTitle">
  <h3 id="crtConfirmDialogTitle">Chiusure M5 dentro il range</h3>
@@ -360,7 +360,7 @@ function isCryptoMarket(name){
 // Pubblicazione GitHub Pages con URL stabile (?v=81): il manifest separato
 // viene richiesto senza cache. Un reload interno aggiunge un token variabile,
  // ma non cambia l'indirizzo che l'utente ha salvato.
-const MOBILE_BUILD=128,MOBILE_VERSION='12.8 CRT H4 MOBILEAPP + MATRIX';
+const MOBILE_BUILD=129,MOBILE_VERSION='12.9 CRT H4 MOBILEAPP + MATRIX';
 let latestPublishedBuild=MOBILE_BUILD,versionCheckBusy=false;
 function mobileReleaseUI(message,outdated=false){
  const bar=document.getElementById('mobileReleaseBar');
@@ -1873,7 +1873,7 @@ function render(){
    '<div class="crtAlert">PROSSIMO A '+(side==='BUY'?'MIN':'MAX')+
    ' H4 · distanza '+(100*c.distance).toFixed(1)+'% del range · ATTENDI LA ROTTURA</div>':'';
   return '<article class="market"><div class="marketTop"><span class="num">'+(i+1)+'</span>'+
-   '<button type="button" class="name lmNativeSymbol" data-lm-native="'+e(r.name)+'" aria-label="Apri '+e(r.name)+' in cTrader">'+e(r.name)+'<span class="lmNavMark" aria-hidden="true">↗</span></button><span class="engineTag '+(crtMode?'':'trend')+'">'+tag+'</span>'+
+   '<button type="button" class="name lmNativeSymbol" data-lm-native="'+e(r.name)+'" aria-label="Apri grafico M5 di '+e(r.name)+'">'+e(r.name)+'<span class="lmNavMark" aria-hidden="true">↗</span></button><span class="engineTag '+(crtMode?'':'trend')+'">'+tag+'</span>'+
    '<span class="score '+(side==='BUY'?'up':side==='SELL'?'down':'')+'">'+heading+
    (crtMode?'<small>FASE CRT</small>':'')+'</span></div>'+
    '<div class="meta"><span class="'+(side==='BUY'?'up':side==='SELL'?'down':'')+'">'+
@@ -3041,6 +3041,8 @@ const lmMxSymbols=['XAUUSD','US100','EURUSD','GBPUSD','USDJPY','USDCHF','USDCAD'
 const lmMxFlags={XAUUSD:'🟨🇺🇸',US100:'🇺🇸',EURUSD:'🇪🇺🇺🇸',GBPUSD:'🇬🇧🇺🇸',USDJPY:'🇺🇸🇯🇵',USDCHF:'🇺🇸🇨🇭',USDCAD:'🇺🇸🇨🇦',AUDUSD:'🇦🇺🇺🇸',NZDUSD:'🇳🇿🇺🇸',EURJPY:'🇪🇺🇯🇵',GBPJPY:'🇬🇧🇯🇵',EURGBP:'🇪🇺🇬🇧'};
 const lmMxFrames=[['H1',15,60],['M30',13,30],['M15',11,15],['M5',5,5],['M1',1,1]];
 const lmMxCache=new Map(),lmMxDue=new Map(),lmMxErrors=new Map();
+const lmMxChartBars=new Map();
+let lmMxLastHTML='';
 let lmMxBusy=false;
 const lmMxKey=(name,tf)=>name+':'+tf;
 function lmMxRender(){
@@ -3052,7 +3054,7 @@ function lmMxRender(){
   return {name,frames,rank,old};
  }).sort((a,b)=>Number(!!b.rank)-Number(!!a.rank)||(b.rank?.score??0)-(a.rank?.score??0)||(b.rank?.gap??0)-(a.rank?.gap??0)||a.name.localeCompare(b.name));
  const color=d=>d>0?'mxUp':d<0?'mxDown':'mxFlat';
- $('lmMatrixRows').innerHTML=rows.map((r,i)=>{
+ const nextHTML=rows.map((r,i)=>{
   const cells=r.frames.map((f,j)=>{
    const d=f&&f.score>=50?f.dir:0;
    const stale=f&&(now>f.t+3*lmMxFrames[j][2]*60000||lmMxErrors.has(lmMxKey(r.name,lmMxFrames[j][0])));
@@ -3061,8 +3063,9 @@ function lmMxRender(){
   }).join('');
   const q=r.rank?Math.round(r.rank.score):0,side=r.rank?.dir||0;
   const score=r.rank?(side>0?'▲ ':side<0?'▼ ':'')+q+(r.old?'*':'')+'<span class="mxMeter"><i style="width:'+q+'%"></i></span>':'—';
-  return '<tr><td>'+(r.rank?String(i+1).padStart(2,'0'):'—')+'</td><td class="mxSym"><button type="button" class="lmNativeSymbol" data-lm-native="'+e(r.name)+'" aria-label="Apri '+e(r.name)+' in cTrader"><span class="mxFlags">'+lmMxFlags[r.name]+'</span>'+e(r.name)+'</button></td>'+cells+'<td class="mxScore '+(r.rank?color(side):'mxMissing')+'">'+score+'</td></tr>';
+  return '<tr><td>'+(r.rank?String(i+1).padStart(2,'0'):'—')+'</td><td class="mxSym"><button type="button" class="lmNativeSymbol" data-lm-native="'+e(r.name)+'" aria-label="Apri grafico M5 di '+e(r.name)+'"><span class="mxFlags">'+lmMxFlags[r.name]+'</span>'+e(r.name)+'</button></td>'+cells+'<td class="mxScore '+(r.rank?color(side):'mxMissing')+'">'+score+'</td></tr>';
  }).join('');
+ if(nextHTML!==lmMxLastHTML){$('lmMatrixRows').innerHTML=nextHTML;lmMxLastHTML=nextHTML;}
  const ready=rows.filter(r=>r.rank).length,old=rows.filter(r=>r.old).length;
  $('lmMatrixStatus').textContent=!app.connected?'In attesa del collegamento cTrader':(app.busy?'CRT in aggiornamento · Matrix in attesa · ':'')+ready+'/12 classificati · '+lmMxCache.size+'/60 timeframe'+(old?' · '+old+' storici':'')+(lmMxErrors.size?' · '+lmMxErrors.size+' richieste da riprovare':'');
 }
@@ -3095,6 +3098,7 @@ function lmMxAccept(name,tf,source){
  if(!frame||!lmMxSymbols.includes(name)||!Array.isArray(source))return false;
  const now=Date.now(),minutes=frame[2],key=lmMxKey(name,tf);
  const closed=[...new Map(source.filter(b=>Number.isFinite(b.t)&&b.t>0&&now>=b.t+minutes*60000).map(b=>[b.t,b])).values()].sort((a,b)=>a.t-b.t);
+ if(tf==='M5'&&closed.length>=2){const oldBars=lmMxChartBars.get(name);if(!oldBars||closed.at(-1).t>=oldBars.at(-1).t)lmMxChartBars.set(name,closed.slice(-80));}
  const f=lmMatrixAnalyze(closed);
  if(!f)return false;
  const existing=lmMxCache.get(key);
@@ -3142,39 +3146,63 @@ setInterval(()=>{void lmMxTick()},750);
 
 lmMxRender();
 
-function lmNativeRoute(canonical,symbol,scoreAlias){
- const actual=String(symbol||'').trim();
- if(!actual||!Number.isFinite(scoreAlias(actual,canonical)))return null;
- return '/symbols/'+encodeURIComponent(actual)+'/info';
+
+function lmValidChartBars(source,now){
+ return [...new Map((source||[]).filter(b=>[b.t,b.o,b.h,b.l,b.c].every(Number.isFinite)&&b.t>0&&b.t+300000<=now&&b.h>=Math.max(b.o,b.c,b.l)&&b.l<=Math.min(b.o,b.c)).map(b=>[b.t,b])).values()].sort((a,b)=>a.t-b.t).slice(-58);
 }
-let lmNativeNavBusy=false;
-async function lmOpenNativeFromRanking(name,status){
- if(lmNativeNavBusy)return;
- if(!app.connected||!app.adapter){status.textContent='Collegati a cTrader prima di aprire il simbolo.';return;}
- if(app.tradeBusy||app.draftBusy||$('orderDialog')?.open){status.textContent='Completa o chiudi il ticket prima di cambiare simbolo.';return;}
+function lmGraphMarkup(bars){
+ if(bars.length<2)return '';
+ let lo=Math.min(...bars.map(b=>b.l)),hi=Math.max(...bars.map(b=>b.h));
+ const pad=(hi-lo)*.1||Math.max(Math.abs(hi)*.0001,.00001);hi+=pad;lo-=pad;
+ const y=v=>270-(v-lo)/(hi-lo)*240,x=i=>22+i*600/(bars.length-1);
+ const digits=hi<10?5:hi<1000?3:2;
+ const grid=Array.from({length:5},(_,i)=>{const yy=30+60*i,p=hi-(hi-lo)*i/4;return '<line x1="14" y1="'+yy+'" x2="640" y2="'+yy+'" stroke="#304254" stroke-dasharray="3 5"/><text x="646" y="'+(yy+4)+'" fill="#a9bbcd" font-size="11">'+p.toFixed(digits)+'</text>';}).join('');
+ const w=Math.min(9,600/bars.length*.7);
+ return grid+bars.map((b,i)=>{const px=x(i),color=b.c>=b.o?'#00ce83':'#fc5366';return '<line x1="'+px+'" x2="'+px+'" y1="'+y(b.h)+'" y2="'+y(b.l)+'" stroke="'+color+'" stroke-width="1.5"/><rect x="'+(px-w/2)+'" y="'+Math.min(y(b.o),y(b.c))+'" width="'+w+'" height="'+Math.max(1.5,Math.abs(y(b.o)-y(b.c)))+'" fill="'+color+'"/>';}).join('');
+}
+let lmChartToken=0;
+async function lmOpenRankingChart(name,status){
+ if(app.tradeBusy||app.draftBusy||$('orderDialog')?.open){status.textContent='Completa o chiudi il ticket prima di aprire il grafico.';return;}
+ const dlg=$('chartDialog'),notice=$('chartModalNotice'),svg=$('chartModalSvg');
+ const token=++lmChartToken;
  const row=app.results.get(name);
  const symbol=row?app.symbols.find(s=>n(field(s,['id','symbolId']))===Number(row.id)):matchSymbol(name);
- const brokerName=symbol?String(field(symbol,['name','symbolName'])||'').trim():'';
- const route=lmNativeRoute(name,brokerName,crtSymbolAliasScore);
- if(!route){status.textContent='Simbolo '+name+' non verificato presso il broker.';return;}
- const fallback=()=>{
-  if(row&&row.m5bars?.length>=25){openSelectedChart(row);$('chartModalNotice').textContent='Apertura nativa non riuscita. Grafico M5 interno di '+name+'; puoi riprovare dalla scheda.';}
+ const id=symbol?n(field(symbol,['id','symbolId'])):NaN;
+ const actual=symbol?String(field(symbol,['name','symbolName'])||''):'';
+ const verified=Number.isFinite(id)&&id>0&&Number.isFinite(crtSymbolAliasScore(actual,name));
+ pendingChartRow=verified?{name,id}:null;
+ $('retryNativeChart').disabled=!verified;
+ $('chartModalHeading').textContent='GRAFICO M5 · '+name;
+ notice.textContent='Caricamento delle candele del broker…';
+ svg.innerHTML='<text x="22" y="150" fill="#a9bbcd" font-size="15">Caricamento M5…</text>';
+ if(!dlg.open)dlg.showModal();
+ status.textContent='Grafico selezionato: '+name;
+ const current=()=>token===lmChartToken&&dlg.open;
+ const paint=source=>{
+  const bars=lmValidChartBars(source,Date.now());if(!current()||bars.length<2)return false;
+  svg.innerHTML=lmGraphMarkup(bars);
+  const last=bars.at(-1).t+300000;
+  notice.textContent=name+' · '+bars.length+' candele M5 chiuse · ultima '+new Date(last).toLocaleString('it-IT')+(Date.now()-last>900000?' · STORICO':'')+' · grafico interno';
+  return true;
  };
- if(typeof SDK.openInternalUrl!=='function'){status.textContent='Navigazione nativa non disponibile in questo host.';fallback();return;}
- lmNativeNavBusy=true;
- status.textContent='Apertura '+brokerName+' in cTrader…';
+ const cached=[row?.m5bars||[],lmMxChartBars.get(name)||[]].sort((a,b)=>(b.at(-1)?.t||0)-(a.at(-1)?.t||0))[0];
+ if(paint(cached))return;
+ if(!app.connected||!app.adapter||!verified){notice.textContent='Dati M5 non disponibili: verifica il collegamento e il simbolo broker.';return;}
  try{
-  await firstValueFrom(SDK.openInternalUrl(app.adapter,{url:route}).pipe(take(1),timeout({first:6000})));
-  status.textContent='Richiesta inviata per '+brokerName+'. Tocca il grafico nella scheda per aprirlo a schermo intero.';
- }catch(err){console.warn('Navigazione simbolo Matrix/CRT:',err);status.textContent='Impossibile aprire '+brokerName+'. Riprova.';fallback();}
- finally{lmNativeNavBusy=false;}
+  const to=Date.now(),response=await firstValueFrom(SDK.getTrendbarList(app.adapter,{symbolId:id,period:PLUGIN_TF.M5,fromTimestamp:to-14*86400000,toTimestamp:to,count:300,type:0}).pipe(take(1),timeout({first:9500})));
+  const bars=assertTrendbarCadence(barsFromProto(response),5,'M5');
+  if(!current())return;
+  const valid=lmValidChartBars(bars,Date.now());
+  if(!paint(valid))throw Error('Candele M5 insufficienti');
+  lmMxChartBars.set(name,valid);
+ }catch(err){if(current()){notice.textContent='Grafico M5 non disponibile: '+String(err?.message||err);svg.innerHTML='<text x="22" y="150" fill="#a9bbcd" font-size="15">Nessun dato M5 disponibile</text>';}}
 }
+$('chartDialog').addEventListener('close',()=>{lmChartToken++;$('retryNativeChart').disabled=false;});
 for(const [root,statusId] of [['lmMatrixRows','lmMatrixNavStatus'],['ranking','lmCrtNavStatus']]){
  $(root).addEventListener('click',ev=>{
-  const btn=ev.target.closest('[data-lm-native]');
-  if(!btn)return;
+  const btn=ev.target.closest('[data-lm-native]');if(!btn)return;
   ev.preventDefault();ev.stopPropagation();
-  void lmOpenNativeFromRanking(btn.dataset.lmNative,$(statusId));
+  void lmOpenRankingChart(btn.dataset.lmNative,$(statusId));
  });
 }
 
