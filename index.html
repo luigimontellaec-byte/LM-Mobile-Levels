@@ -30,6 +30,7 @@ function assertTrendbarCadence(bars,minutes,name){
  return bars;
 }
 
+const PLUGIN_TF=Object.freeze({M5:5,M15:11,M30:13,H1:15,H4:18,D1:22});
 const DAY=86400000, M15=900000;
 function nyDST(t){const y=new Date(t).getUTCFullYear(),m=Date.UTC(y,2,1,7),v=Date.UTC(y,10,1,6);return t>=m+((7-new Date(m).getUTCDay())%7+7)*DAY&&t<v+((7-new Date(v).getUTCDay())%7)*DAY}
 const tradingDay=t=>Math.floor((t+(nyDST(t)?3:2)*3600000)/DAY)*DAY;
@@ -198,10 +199,6 @@ $('lmMatrix').addEventListener('toggle',()=>{if($('lmMatrix').open){lmMxRender()
 $('lmMatrixRefresh').addEventListener('click',()=>{lmMxDue.clear();lmMxRender();void lmMxTick();});
 setInterval(()=>{void lmMxTick()},750);
 
-lmMxRender();
-
-
-
 const app={adapter:null,connected:false,busy:false,tradeBusy:false,draftBusy:false,symbols:[],results:new Map()};
 const aliases={US100:['US100','NAS100','NASDAQ100','USTEC','NASUSD'],XAUUSD:['XAUUSD','GOLD'],US500:['US500','SP500','SPX500','USA500'],GER40:['GER40','DE40','DAX40','GERMANY40']};
 const suffix=new Set(['','C','M','I','S','STD','STDC','RAW','PRO','ECN','CASH','SPOT','MINI','MICRO','A','B']);
@@ -309,5 +306,5 @@ $('vaScope').onchange=()=>void startVA(true);$('vaMinHeld').onchange=()=>void st
 for(const id of ['vaSearch','vaOld','vaLimit'])$(id).addEventListener('input',renderVA);
 setInterval(renderVA,5000);
 setInterval(()=>{if(!scanRunning&&document.visibilityState!=='hidden')void startVA(false)},60000);
-renderVA();connect();
+lmMxRender();renderVA();connect();
 </script></body></html>
