@@ -1,16 +1,19 @@
-<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>LM VALUE AREA MOBILE · 15.3 + Trend Matrix</title><style>
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>LM VALUE AREA MOBILE · 15.4 + Trend Matrix</title><style>
 :root{color-scheme:dark;--bg:#060b12;--panel:#101c29;--gold:#e7c475;--muted:#9aadc1;--fg:#edf3fa;--line:#35475a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px system-ui,-apple-system,sans-serif}main{max-width:740px;margin:auto;padding:14px 12px 50px}header{display:flex;align-items:center;gap:12px;margin:6px 0 17px}.logo{border:1px solid var(--gold);border-radius:13px;width:50px;height:50px;display:grid;place-items:center;color:var(--gold);font:bold 23px Georgia}.brand h1{font-size:18px;letter-spacing:1px;margin:0;color:var(--gold)}.brand p{margin:4px 0;color:var(--muted);font-size:11px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:12px;margin-bottom:12px}h2{font-size:15px;margin:0 0 8px;color:var(--gold)}.hint,.vaFoot,.mxFoot,.mxSub,#lmMatrixNavStatus{font-size:11px;color:var(--muted);line-height:1.55}.filters{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:10px 0}label{font-size:11px;color:#c5d2e0}input,select,button{font:inherit;color:var(--fg);background:#142538;border:1px solid #53667c;border-radius:8px;min-height:42px;padding:8px}input:not([type=checkbox]),select{display:block;width:100%;margin-top:4px}button{cursor:pointer;touch-action:manipulation}.reload{width:100%;background:#dfbd70;color:#172131;font-weight:900;border:none}.check{display:flex;align-items:center;gap:8px}.check input{min-height:18px;width:18px}.status{font-size:12px;color:#d4e4f0;padding:9px 0;line-height:1.5}.vaCard{background:#0d1825;border:1px solid #30445a;border-radius:12px;margin:10px 0;padding:11px}.vaTop{display:flex;align-items:center;gap:8px}.rank{color:var(--gold);font-size:12px;font-weight:bold}.sym{flex:1;background:none;border:0;text-align:left;padding:0;font-size:19px;font-weight:900;min-height:36px}.state{font-size:9px;font-weight:800;white-space:nowrap}.live,.sup,.mxUp{color:#2fd08a}.old{color:#d8b676}.res,.mxDown{color:#ff737b}.vaMetrics{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:8px 0}.vaMetrics small{display:block;color:var(--muted);font-size:10px}.vaMetrics strong{font-size:15px;display:block;margin-top:3px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.vaBar{height:3px;background:#243446;margin:9px 0 12px;border-radius:3px}.vaBar i{display:block;height:100%;background:#d9b469;border-radius:3px}.vaLine,.vaLabels{display:grid;grid-template-columns:1.25fr .8fr 1fr .65fr;gap:4px;align-items:center;font-variant-numeric:tabular-nums}.vaLabels{font-size:9px;color:#9aadc1;padding:2px 0 6px}.vaLine{font-size:12px;padding:6px 0;border-top:1px solid #253549}.vaLine span:nth-child(3),.vaLine span:nth-child(4){color:#c3d1df}.vaPrice{color:var(--gold);background:#30291c;border-radius:5px;font-weight:800;font-size:10px;padding:6px;margin:3px 0}.vaFoot{font-size:10px;margin-top:7px}.empty{color:var(--muted);padding:10px 0}.mxScroll{overflow-x:auto}.mxScroll table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:11px}.mxScroll td,.mxScroll th{padding:7px 2px;text-align:center;border-bottom:1px solid #30445a}.mxScroll th{color:#a7bacd;font-size:9px}.mxSym button{border:0;background:none;color:white;padding:2px;text-align:left;min-height:36px;font-size:11px;font-weight:800;max-width:100%;overflow-wrap:anywhere}.mxFlags{display:none}.mxScore{font-weight:900}.mxMeter{display:block;height:3px;background:#30445a}.mxMeter i{display:block;height:100%;background:currentColor}.mxOld,.mxFlat{color:#deb66b}.mxMissing{color:#728397}.mxBtn{width:100%;margin-top:9px}summary{cursor:pointer;font-weight:850;color:var(--gold);min-height:36px}dialog{background:#101b28;color:#eef6ff;border:1px solid #bca568;border-radius:12px;width:calc(100% - 18px);max-width:640px;padding:12px}dialog::backdrop{background:#000c}#chartSvg{width:100%;height:auto;display:block;background:#080f17;border-radius:8px}#chartClose{width:100%;margin-top:10px}#vaErrors{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;color:#e5ae8a}footer{font-size:10px;color:var(--muted);padding:8px 3px}
 
 [hidden]{display:none!important}.vaCard{cursor:pointer;touch-action:manipulation}.chartGo{width:100%;margin-top:9px;min-height:44px;background:#21364c;border-color:#bca568;color:#f5d894;font-size:12px;font-weight:850}.mxScroll tbody tr{cursor:pointer;touch-action:manipulation}.mxSym button{color:#f5d894;text-decoration:underline;text-underline-offset:3px}
 #vaChart{max-width:760px;margin:auto;padding:12px 10px max(16px,env(safe-area-inset-bottom));min-height:100vh;background:#060b12}#chartTop{display:flex;align-items:center;gap:12px;margin-bottom:12px}#chartClose{width:auto;min-width:100px;margin:0}#chartTitle{flex:1;margin:0;font-size:19px;overflow-wrap:anywhere}#chartFrames{display:flex;gap:8px;margin-bottom:10px}#chartFrames button{flex:1;font-weight:800}#chartFrames button[aria-pressed=true]{background:#dfbd70;color:#172131;border-color:#dfbd70}#chartSvg{width:100%;max-height:68vh;height:auto;min-height:230px}#chartNative,#chartReload{width:100%;margin-top:8px}.chartLegend2{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0;font-size:11px;color:#a7bacd}#chartNote{min-height:30px}
-</style></head><body><main id="dashboard"><header><div class="logo">LM</div><div class="brand"><h1>VALUE AREA PRO</h1><p>15.3 · CLASSIFICA ZONE DI RIMBALZO</p></div></header><section class="panel"><h2>CLASSIFICA LIVE · VALUE AREA</h2><p class="hint">Zone storiche M15 delle ultime 30 giornate, fisse dalla chiusura NY. Ordine per distanza dalla linea più vicina, normalizzata sull’escursione media delle 14 giornate valide precedenti. Il conteggio dei rimbalzi passati non predice il prossimo.</p><div class="filters"><label>Mercati<select id="vaScope"><option value="main">12 principali</option><option value="all">Tutti i simboli broker</option></select></label><label>Quante righe<select id="vaLimit"><option>10</option><option>20</option><option>30</option><option value="1000">Tutte</option></select></label><label>Minimo rimbalzi<select id="vaMinHeld"><option>2</option><option>3</option><option>4</option></select></label><label>Cerca simbolo<input id="vaSearch" type="search" placeholder="XAUUSD"></label></div><label class="check"><input id="vaOld" type="checkbox" checked>Mostra anche ultimi prezzi non live (marcati storico)</label><button class="reload" id="vaReload">AGGIORNA CLASSIFICA</button><div class="status" id="vaStatus" role="status">Connessione cTrader…</div><div id="nativeStatus" class="hint" role="status" aria-live="polite">Tocca il simbolo per aprire il grafico nativo tramite ID broker. Se il tuo cTrader non supporta questa funzione, usa la ricerca filtrata del simbolo. Il pulsante LINEE apre il grafico Value Area.</div><button id="nativeFallback" type="button" hidden>CERCA SIMBOLO IN CTRADER</button><button id="nativeRefresh" type="button" style="width:100%;margin-top:8px">RICARICA WEBAPP 15.3</button><details><summary>Diagnostica storico</summary><pre id="vaErrors"></pre></details><div id="vaRows"></div></section><details class="panel gold" id="lmMatrix">
+
+#chartTrade{margin:12px 0;padding:12px;border:1px solid #53667c;border-radius:12px;background:#101c29}
+#chartTrade h2{margin-bottom:5px}.tradeGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:10px 0}.tradeGrid input{min-width:0;font-size:16px}.tradeActions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.tradeActions button{font-weight:900;min-height:48px;color:white;font-size:16px;border:0}#tradeBuy{background:#087e55}#tradeSell{background:#bd3547}#tradeBuy:disabled,#tradeSell:disabled,#tradeConfirm:disabled{opacity:.45}.tradeQuote{display:flex;justify-content:space-between;font-size:12px;font-variant-numeric:tabular-nums;gap:8px;color:#c5d2e0}#tradeReview{border-top:1px solid #53667c;margin-top:12px;padding-top:12px}#tradeReviewText,#tradeFeedback{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.55}#tradeReviewText{color:#f2d492}#tradeFeedback{color:#c8dbed;margin-top:8px}#tradeConfirm{background:#d9b469;color:#111a23;font-weight:900}#tradeCancel{background:#243649}#tradeUnlock{width:100%;margin-top:8px}#tradeAck{min-height:18px;width:18px;flex-shrink:0}#tradeUnit{width:100%}
+</style></head><body><main id="dashboard"><header><div class="logo">LM</div><div class="brand"><h1>VALUE AREA PRO</h1><p>15.4 · CLASSIFICA ZONE DI RIMBALZO</p></div></header><section class="panel"><h2>CLASSIFICA LIVE · VALUE AREA</h2><p class="hint">Zone storiche M15 delle ultime 30 giornate, fisse dalla chiusura NY. Ordine per distanza dalla linea più vicina, normalizzata sull’escursione media delle 14 giornate valide precedenti. Il conteggio dei rimbalzi passati non predice il prossimo.</p><div class="filters"><label>Mercati<select id="vaScope"><option value="main">12 principali</option><option value="all">Tutti i simboli broker</option></select></label><label>Quante righe<select id="vaLimit"><option>10</option><option>20</option><option>30</option><option value="1000">Tutte</option></select></label><label>Minimo rimbalzi<select id="vaMinHeld"><option>2</option><option>3</option><option>4</option></select></label><label>Cerca simbolo<input id="vaSearch" type="search" placeholder="XAUUSD"></label></div><label class="check"><input id="vaOld" type="checkbox" checked>Mostra anche ultimi prezzi non live (marcati storico)</label><button class="reload" id="vaReload">AGGIORNA CLASSIFICA</button><div class="status" id="vaStatus" role="status">Connessione cTrader…</div><div id="nativeStatus" class="hint" role="status" aria-live="polite">Tocca il simbolo per aprire il grafico nativo tramite ID broker. Se il tuo cTrader non supporta questa funzione, usa la ricerca filtrata del simbolo. Il pulsante LINEE apre il grafico Value Area.</div><button id="nativeFallback" type="button" hidden>CERCA SIMBOLO IN CTRADER</button><button id="nativeRefresh" type="button" style="width:100%;margin-top:8px">RICARICA WEBAPP 15.4</button><details><summary>Diagnostica storico</summary><pre id="vaErrors"></pre></details><div id="vaRows"></div></section><details class="panel gold" id="lmMatrix">
  <summary>▥ LM TREND MATRIX <span style="font-size:10px;color:#91a0b4">EMA 9/21</span></summary>
  <div class="mxSub">Classifica indipendente Value Area · H1 60% / M15 40% · solo analisi su barre chiuse · 12 strumenti</div>
  <div class="mxScroll"><table aria-label="Classifica Trend Matrix"><colgroup><col style="width:6%"><col style="width:31%"><col span="5" style="width:9%"><col style="width:18%"></colgroup><thead><tr><th>#</th><th>SIMBOLO</th><th>H1</th><th>M30</th><th>M15</th><th>M5</th><th>M1</th><th>FORZA</th></tr></thead><tbody id="lmMatrixRows"></tbody></table></div>
  <div id="lmMatrixNavStatus" role="status" aria-live="polite">Tocca il simbolo per aprire il grafico nativo cTrader.</div><div class="mxFoot" id="lmMatrixStatus" role="status">Apri per caricare i dati del broker.</div>
  <div class="mxFoot">▲ BUY · ▼ SELL · ● debole/neutro · — dati mancanti · * storico da verificare. Il punteggio non è una probabilità di successo.</div>
  <button type="button" class="mxBtn" id="lmMatrixRefresh">↻ AGGIORNA MATRIX</button>
-</details><footer>LM VALUE AREA 15.3 · Trend Matrix Classic 2.6 · sola analisi, nessun invio ordini. Dati del broker. Il mercato aperto non è verificato tramite orari broker: LIVE significa Bid recente.</footer></main><section id="vaChart" hidden aria-label="Grafico del simbolo"><div id="chartTop"><button type="button" id="chartClose">‹ CLASSIFICA</button><h2 id="chartTitle">Grafico</h2></div><div id="chartFrames" aria-label="Timeframe"><button type="button" data-chart-tf="M5">M5</button><button type="button" data-chart-tf="M15">M15</button><button type="button" data-chart-tf="H1">H1</button></div><svg id="chartSvg" viewBox="0 0 380 320" role="img" aria-label="Grafico candele e linee di riferimento"></svg><div class="chartLegend2"><span class="res">— Linee sopra</span><span class="sup">— Linee sotto</span><span style="color:#e7c475">— Ultimo prezzo</span></div><p class="hint" id="chartNote" role="status"></p><button type="button" id="chartReload">↻ AGGIORNA CANDELE</button><button type="button" id="chartNative">APRI GRAFICO NATIVO CTRADER</button><button type="button" id="chartNativeInfo" style="width:100%;margin-top:8px">CERCA SIMBOLO IN CTRADER</button><p class="hint" id="chartNativeNote" role="status">Il grafico qui sopra è interno alla WebApp. Dalla scheda cTrader puoi aprire il grafico nativo.</p></section><script type="module">import {createClientAdapter} from 'https://esm.sh/@spotware-web-team/sdk-external-api@0.0.5';
+</details><footer>LM VALUE AREA 15.4 · Trend Matrix Classic 2.6 · analisi e trading manuale su conferma. Nessuna apertura automatica. Dati del broker. Il mercato aperto non è verificato tramite orari broker: LIVE significa Bid recente.</footer></main><section id="vaChart" hidden aria-label="Grafico del simbolo"><div id="chartTop"><button type="button" id="chartClose">‹ CLASSIFICA</button><h2 id="chartTitle">Grafico</h2></div><div id="chartFrames" aria-label="Timeframe"><button type="button" data-chart-tf="M5">M5</button><button type="button" data-chart-tf="M15">M15</button><button type="button" data-chart-tf="H1">H1</button></div><svg id="chartSvg" viewBox="0 0 380 320" role="img" aria-label="Grafico candele e linee di riferimento"></svg><div class="chartLegend2"><span class="res">— Linee sopra</span><span class="sup">— Linee sotto</span><span style="color:#e7c475">— Ultimo prezzo</span></div><p class="hint" id="chartNote" role="status"></p><section id="chartTrade"><h2>TRADING MANUALE · <span id="tradeSymbol">—</span></h2><p class="hint">Ordine a mercato sul conto attivo in cTrader. Prova prima in demo. SL e TP sono distanze dal prezzo di esecuzione.</p><div class="tradeQuote"><span id="tradeBid">BID —</span><span id="tradeAsk">ASK —</span></div><label>Unità SL / TP<select id="tradeUnit"><option value="EUR">Euro (€) stimati</option><option value="PIPS">Pips del broker</option></select></label><div class="tradeGrid"><label>Lotto<input id="tradeLot" type="number" inputmode="decimal" min="0.001" step="any" value="0.01"></label><label id="tradeSlLabel">SL (€)<input id="tradeSL" type="number" inputmode="decimal" min="0.00001" step="any" placeholder="10"></label><label id="tradeTpLabel">TP (€)<input id="tradeTP" type="number" inputmode="decimal" min="0.00001" step="any" placeholder="20"></label></div><div class="tradeActions"><button type="button" id="tradeBuy">BUY</button><button type="button" id="tradeSell">SELL</button></div><div id="tradeReview" hidden><div id="tradeReviewText"></div><label class="check"><input id="tradeAck" type="checkbox">Confermo simbolo, lotto, SL/TP e conto attivo. L'esecuzione può subire slippage.</label><div class="tradeActions"><button type="button" id="tradeConfirm" disabled>CONFERMA ORDINE</button><button type="button" id="tradeCancel">ANNULLA</button></div></div><div id="tradeFeedback" role="status" aria-live="polite"></div><button id="tradeUnlock" type="button" hidden>HO VERIFICATO ORDINI E POSIZIONI · SBLOCCA</button></section><button type="button" id="chartReload">↻ AGGIORNA CANDELE</button><button type="button" id="chartNative">APRI GRAFICO NATIVO CTRADER</button><button type="button" id="chartNativeInfo" style="width:100%;margin-top:8px">CERCA SIMBOLO IN CTRADER</button><p class="hint" id="chartNativeNote" role="status">Il grafico qui sopra è interno alla WebApp. Dalla scheda cTrader puoi aprire il grafico nativo.</p></section><script type="module">import {createClientAdapter} from 'https://esm.sh/@spotware-web-team/sdk-external-api@0.0.5';
 import * as SDK from 'https://esm.sh/@spotware-web-team/sdk@0.0.20';
 import {firstValueFrom,take,timeout} from 'https://esm.sh/rxjs@7.8.2';
 import {createLogger} from 'https://esm.sh/@veksa/logger@1.0.6';
@@ -282,8 +285,12 @@ function receiveQuote(ev){let x=ev;for(let k=0;k<5&&x&&field(x,['symbolId'])==nu
  const id=n(field(x,['symbolId']));if(!(id>0))return;const now=Date.now(),stamp=n(field(x,['timestamp'])),ms=stamp>1e15?stamp/1000:stamp>1e12?stamp:stamp>1e9?stamp*1000:NaN;
  if(Number.isFinite(ms)&&(now-ms>120000||ms-now>60000))return;
  if(field(x,['hasGap'])===true)quotes.delete(id);
- const raw=field(x,['bid']);if(raw==null||!(n(raw)>0))return;
- quotes.set(id,{bid:n(raw)/100000,at:Number.isFinite(ms)?Math.min(now,ms):now});
+ const q={...(quotes.get(id)||{})},at=Number.isFinite(ms)?Math.min(now,ms):now;
+ const raw=field(x,['bid']),ask=field(x,['ask']);
+ if(raw!=null&&n(raw)>0&&at>=(q.bidAt||0)){q.bid=n(raw)/100000;q.bidAt=at;q.at=at}
+ if(ask!=null&&n(ask)>0&&at>=(q.askAt||0)){q.ask=n(ask)/100000;q.askAt=at}
+ if(!(q.bid>0||q.ask>0))return;
+ quotes.set(id,q);if(chartState?.id===id)paintTradeQuote();
  if(now-lastRenderAt>1000){lastRenderAt=now;renderVA();if(chartState&&chartState.id===id)paintChart()}
 }
 function chartMarkup(b,r){if(!b.length)return '';
@@ -308,10 +315,12 @@ function chartBars(source,duration,now=Date.now()){
  return cleanBars(source||[]).filter(x=>x.t+duration<=now).slice(-80);
 }
 async function openChart(id,name,tf='M15',force=false){
+ if(tradeBusy){$('tradeFeedback').textContent='Attendi la risposta dell’ordine prima di cambiare grafico.';return;}
  if(!Number.isFinite(id)||!chartFrames[tf])return;
  const [period,duration]=chartFrames[tf],token=++chartToken,r=records.get(id),old=chartState;
  if($('vaChart').hidden){dashboardScroll=window.scrollY||0;$('dashboard').hidden=true;$('vaChart').hidden=false;window.scrollTo(0,0)}
  selectedId=id;chartState={id,name,tf,duration,bars:[],warning:''};
+ resetTradePanel(id,name,old?.id!==id);
  $('chartTitle').textContent=name+' · '+tf;$('chartNote').textContent='Caricamento candele del broker…';$('chartSvg').innerHTML='';$('chartNativeNote').textContent='Il grafico qui sopra è interno alla WebApp.';
  $('chartNative').disabled=!app.connected;$('chartNativeInfo').disabled=!app.connected||typeof SDK.openInternalUrl!=='function';
  document.querySelectorAll('[data-chart-tf]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.chartTf===tf)));
@@ -334,8 +343,301 @@ async function openChart(id,name,tf='M15',force=false){
   else $('chartNote').textContent='Grafico non disponibile: '+errorText(ex)+' · Premi AGGIORNA CANDELE.';
  }
 }
-function closeChart(){chartToken++;chartState=null;selectedId=null;$('vaChart').hidden=true;$('dashboard').hidden=false;renderVA();lmMxRender();window.scrollTo(0,dashboardScroll)}
+function closeChart(){if(tradeBusy){$('tradeFeedback').textContent='Invio in corso: controlla l’esito prima di tornare.';return}clearTradeDraft();chartToken++;chartState=null;selectedId=null;$('vaChart').hidden=true;$('dashboard').hidden=false;renderVA();lmMxRender();window.scrollTo(0,dashboardScroll)}
 
+
+
+async function symbolDetails(id){
+ if(typeof SDK.getSymbol!=='function')throw Error('SDK getSymbol non disponibile');
+ const v=await firstValueFrom(SDK.getSymbol(app.adapter,{symbolId:[id]}).pipe(take(1),timeout({first:10000})));
+ const info=list(v,['symbol','symbols'])[0];if(!info)throw Error('Specifiche contratto mancanti');return info;
+}
+// Calcolo lotto e rischio MULTIASSET da metadata effettivi del broker.
+// NOTA: Open API ha volume e lotSize in centesimi di unità base.
+function lotVolume(lot,info){
+ const size=n(field(info,['lotSize'])),min=n(field(info,['minVolume'])),max=n(field(info,['maxVolume'])),step=n(field(info,['stepVolume']));
+ if(!(lot>0&&size>0&&min>0&&step>0))throw Error('Specifiche lotto non disponibili: lotSize / minVolume / stepVolume');
+ const volume=lot*size,rounded=Math.round(volume);
+ if(!Number.isSafeInteger(rounded)||Math.abs(rounded-volume)>1e-6)throw Error('Lotto incompatibile con la precisione del broker.');
+ if(rounded<min||(max>0&&rounded>max)||Math.abs((rounded-min)/step-Math.round((rounded-min)/step))>1e-6)
+  throw Error('Lotto non consentito dal broker: minimo '+(min/size).toPrecision(4)+', passo '+(step/size).toPrecision(4)+(max>0?', massimo '+(max/size).toPrecision(4):'')+'.');
+ return rounded;
+}
+const FX_CURRENCIES=['EUR','USD','GBP','JPY','AUD','NZD','CAD','CHF'];
+function fxPairFromName(name){
+ const clean=String(name||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
+ const head=clean.slice(0,6),base=head.slice(0,3),quote=head.slice(3);
+ return FX_CURRENCIES.includes(base)&&FX_CURRENCIES.includes(quote)&&base!==quote?{base,quote}:null;
+}
+function brokerCurrencyMap(symbols){
+ const map=new Map();
+ for(const light of symbols||[]){
+  const pair=fxPairFromName(field(light,['symbolName','name']));
+  if(!pair)continue;
+  for(const [id,currency] of [[n(field(light,['baseAssetId'])),pair.base],[n(field(light,['quoteAssetId'])),pair.quote]]){
+   if(!(id>0))continue;
+   const key=String(id),previous=map.get(key);
+   if(previous&&previous!==currency)map.set(key,'AMBIGUOUS');
+   else if(!previous)map.set(key,currency);
+  }
+ }
+ return map;
+}
+function resolveQuoteCurrency(name,id,info,symbols){
+ const direct=field(info,['quoteCurrency','profitCurrency','quoteAssetName']);
+ if(typeof direct==='string'&&/^[A-Z]{3,5}$/i.test(direct.trim()))
+  return {currency:direct.trim().toUpperCase(),source:'valuta del contratto'};
+ const light=(symbols||[]).find(v=>Number(field(v,['symbolId','id']))===Number(id));
+ const quoteId=n(field(light,['quoteAssetId']));
+ if(quoteId>0){
+  const currency=brokerCurrencyMap(symbols).get(String(quoteId));
+  if(currency&&currency!=='AMBIGUOUS')return {currency,source:'quoteAssetId broker'};
+  throw Error(name+': valuta quoteAssetId '+quoteId+' non identificabile dai simboli broker. Nessun ordine inviato.');
+ }
+ const fx=fxPairFromName(name);
+ if(fx)return {currency:fx.quote,source:'coppia FX esplicita'};
+ // Nessuna presunzione che US100, WTI, DE40 ecc. siano quotati in USD/EUR.
+ const norm=String(name||'').toUpperCase().replace(/[._-].*$/,'');
+ if(/^(XAU|XAG|BTC|ETH)(USD|EUR|GBP|JPY)$/.test(norm))
+  return {currency:norm.slice(3),source:'simbolo base/quote esplicito'};
+ throw Error(name+': il broker non ha comunicato quoteAssetId/valuta P&L. Non è sicuro convertire lo SL € per questo CFD.');
+}
+async function eurToQuote(quote){
+ if(quote==='EUR')return 1;
+ const diagnostics=[];
+ async function getRate(name,inverse){
+  const hit=matchSymbol(name);
+  if(!hit){diagnostics.push(name+': assente dal broker');return null;}
+  const id=n(field(hit,['symbolId','id']));
+  if(!Number.isSafeInteger(id)){diagnostics.push(name+': ID invalido');return null;}
+  try{
+   // Per SL in EUR il cambio non richiede entrambi i lati:
+   // EURUSD usa Bid; USDEUR usa Ask. Il prezzo MARKET conserva
+   // separatamente la verifica Bid+Ask completa.
+   const side=inverse?'ask':'bid';
+   const px=await ensureFxSide(id,side);
+   const rate=inverse?1/px:px;
+   if(Number.isFinite(rate)&&rate>0&&rate<100000)return rate;
+   diagnostics.push(name+': cambio non valido');
+  }catch(err){diagnostics.push(name+': '+String(err?.message||err).slice(0,155));}
+  return null;
+ }
+ const direct=await getRate('EUR'+quote,false);
+ if(direct!==null)return direct;
+ const inverse=await getRate(quote+'EUR',true);
+ if(inverse!==null)return inverse;
+ if(quote!=='USD'){
+  // Solo triangolazione EURUSD * USD/valuta, mai prezzi indovinati.
+  const eurUsd=await getRate('EURUSD',false) || await getRate('USDEUR',true);
+  if(eurUsd!==null){
+   const usdQuote=await getRate('USD'+quote,false) || await getRate(quote+'USD',true);
+   if(usdQuote!==null){
+    const res=eurUsd*usdQuote;
+    if(Number.isFinite(res)&&res>0&&res<100000)return res;
+   }
+  }
+ }
+ throw Error('CONVERSIONE EUR/'+quote+' NON DISPONIBILE. '+
+  'Il problema riguarda la coppia di cambio, non necessariamente il simbolo scelto. '+
+  diagnostics.join(' | ').slice(0,550)+'. Ordine NON inviato.');
+}
+function checkBrokerTradingMode(info,name){
+ const raw=field(info,['tradingMode']);
+ // In ProtoOASymbol, un tradingMode omesso ha default ENABLED = 0.
+ if(raw==null||raw==='')return;
+ const value=String(raw).trim();
+ const known={
+  '0':0,ENABLED:0,
+  '1':1,DISABLED_WITHOUT_PENDINGS_EXECUTION:1,
+  '2':2,DISABLED_WITH_PENDINGS_EXECUTION:2,
+  '3':3,CLOSE_ONLY_MODE:3
+ };
+ const v=Object.prototype.hasOwnProperty.call(known,value)?known[value]:NaN;
+ if(!Number.isFinite(v))
+  throw Error(name+': stato negoziazione non interpretabile (tradingMode='+value+'). Ordine non inviato per sicurezza.');
+ if(v===1)throw Error(name+': broker ha DISABILITATO nuove operazioni e ordini pendenti (tradingMode 1). Controlla orari o condizioni del simbolo.');
+ if(v===2)throw Error(name+': broker non consente nuovi ordini; possibili soltanto esecuzioni di pendenti gia presenti (tradingMode 2).');
+ if(v===3)throw Error(name+': broker consente SOLO CHIUSURE, non nuove posizioni (tradingMode 3).');
+}
+function normalizeOrderEnum(value){
+ if(value==null||value==='')return null;
+ const t=String(value).toUpperCase().trim();
+ if(t==='2'||t==='ORDER_ACCEPTED'||t==='ACCEPTED')return 'ACCEPTED';
+ if(t==='3'||t==='ORDER_FILLED'||t==='FILLED')return 'FILLED';
+ if(t==='11'||t==='ORDER_PARTIAL_FILL'||t==='PARTIAL_FILL'||t==='PARTIALLY_FILLED')return 'PARTIAL';
+ if(t==='7'||t==='ORDER_REJECTED'||t==='REJECTED')return 'REJECTED';
+ if(t==='6'||t==='ORDER_EXPIRED'||t==='EXPIRED')return 'REJECTED';
+ return null;
+}
+function interpretOrderResponse(response){
+ if(!response||typeof response!=='object')return {status:'UNKNOWN'};
+ // I payload SDK possono contenere il messaggio in response, payload, data o result.
+ const queue=[response],seen=new Set();
+ let state='UNKNOWN',why='';
+ const rank={UNKNOWN:0,ACCEPTED:1,PARTIAL:2,FILLED:3,REJECTED:4};
+ for(let depth=0;queue.length&&depth<18;depth++){
+  const node=queue.shift();
+  if(!node||typeof node!=='object'||seen.has(node))continue;
+  seen.add(node);
+  const explicit=field(node,['executionType']);
+  const kind=normalizeOrderEnum(explicit);
+  if(kind&&rank[kind]>rank[state])state=kind;
+  const errorCode=field(node,['errorCode']);
+  if(errorCode!=null&&String(errorCode).trim()){
+   state='REJECTED';why=String(errorCode);
+  }
+  const msg=field(node,['description']);
+  if(why&&msg)why+=': '+String(msg);
+  for(const key of ['result','response','data','payload','executionEvent','event']){
+   const child=field(node,[key]);if(child&&typeof child==='object')queue.push(child);
+  }
+ }
+ return {status:state,reason:why};
+}
+
+const TRADE_HOLD_KEY='lmva:manualOrder:15.4';
+let tradeDraft=null,tradeBusy=false,tradePreparing=false,tradeGeneration=0,localHold=null;
+const tradeFeedback=v=>{$('tradeFeedback').textContent=v};
+function getTradeHold(){if(localHold)return localHold;try{return JSON.parse(localStorage.getItem(TRADE_HOLD_KEY)||'null')}catch{return null}}
+function saveTradeHold(v){localHold=v;try{localStorage.setItem(TRADE_HOLD_KEY,JSON.stringify(v))}catch{}}
+function clearTradeHold(){localHold=null;try{localStorage.removeItem(TRADE_HOLD_KEY)}catch{}}
+function sidePrice(id,side,maxAge=20000,now=Date.now()){
+ const q=quotes.get(Number(id)),p=q?.[side],t=q?.[side+'At'];
+ return p>0&&Number.isFinite(p)&&t>0&&now>=t&&now-t<=maxAge?p:null;
+}
+async function tradeQuoteSubscription(id){
+ if(typeof SDK.subscribeQuotes!=='function')throw Error('Feed quotazioni non disponibile');
+ if(!subscribed.has(id)){
+  await firstValueFrom(SDK.subscribeQuotes(app.adapter,{symbolId:[id],subscribeToSpotTimestamp:true}).pipe(take(1),timeout({first:8000})));
+  subscribed.add(id);
+ }
+}
+async function ensureFxSide(id,side){
+ let p=sidePrice(id,side,45000);if(p!==null)return p;
+ await tradeQuoteSubscription(id);
+ for(let i=0;i<24;i++){p=sidePrice(id,side,45000);if(p!==null)return p;await sleep(250)}
+ throw Error('Cambio live '+side.toUpperCase()+' non disponibile');
+}
+async function ensureTradeQuote(id){
+ let bid=sidePrice(id,'bid'),ask=sidePrice(id,'ask');
+ if(bid!==null&&ask!==null&&ask>=bid)return {bid,ask};
+ await tradeQuoteSubscription(id);
+ for(let i=0;i<24;i++){bid=sidePrice(id,'bid');ask=sidePrice(id,'ask');if(bid!==null&&ask!==null&&ask>=bid)return {bid,ask};await sleep(250)}
+ throw Error('Bid e Ask recenti mancanti. Nessun ordine inviato.');
+}
+function paintTradeQuote(){
+ const c=chartState;if(!c)return;
+ const r=records.get(c.id),bid=sidePrice(c.id,'bid'),ask=sidePrice(c.id,'ask');
+ $('tradeBid').textContent='BID '+fmt(bid,r);$('tradeAsk').textContent='ASK '+fmt(ask,r);
+}
+function tradeGate(){
+ const hold=getTradeHold(),blocked=!app.connected||!chartState||tradeBusy||tradePreparing||!!hold;
+ $('tradeBuy').disabled=blocked;$('tradeSell').disabled=blocked;
+ $('tradeConfirm').disabled=blocked||!tradeDraft||!$('tradeAck').checked;
+ $('tradeUnlock').hidden=!hold||tradeBusy;
+ for(const id of ['tradeLot','tradeUnit','tradeSL','tradeTP'])$(id).disabled=tradeBusy||tradePreparing;
+}
+function clearTradeDraft(){tradeGeneration++;tradeDraft=null;tradePreparing=false;$('tradeReview').hidden=true;$('tradeAck').checked=false;tradeGate()}
+function resetTradePanel(id,name,changed){
+ clearTradeDraft();$('tradeSymbol').textContent=name;
+ if(changed){$('tradeSL').value='';$('tradeTP').value='';$('tradeLot').value='0.01'}
+ const hold=getTradeHold();tradeFeedback(hold?'Ordine precedente da verificare: '+hold.name+' · '+hold.clientOrderId+'. Controlla Ordini/Posizioni prima di sbloccare.':'Inserisci lotto, SL e TP. BUY e SELL aprono una conferma, non inviano subito.');
+ paintTradeQuote();tradeGate();if(app.connected)void tradeQuoteSubscription(id).catch(ex=>tradeFeedback(errorText(ex)));
+}
+function tradeInput(){
+ const lot=Number($('tradeLot').value),sl=Number($('tradeSL').value),tp=Number($('tradeTP').value),unit=$('tradeUnit').value;
+ if(![lot,sl,tp].every(x=>Number.isFinite(x)&&x>0)||!['EUR','PIPS'].includes(unit))throw Error('Inserisci lotto, SL e TP maggiori di zero.');
+ return {lot,sl,tp,unit};
+}
+function protectionDistances(info,volume,input,conversion,entry,side,spread){
+ const digits=n(field(info,['digits'])),pip=n(field(info,['pipPosition'])),rawTick=n(field(info,['tickSize']));
+ if(!Number.isInteger(digits)||digits<0||digits>8)throw Error('Precisione prezzo non disponibile');
+ const tick=rawTick>0?rawTick:10**-digits,scale=tick*100000,step=Math.round(scale);
+ if(!Number.isSafeInteger(step)||step<1||Math.abs(scale-step)>1e-6)throw Error('Tick incompatibile con protezioni relative del broker');
+ if(input.unit==='PIPS'&&(!Number.isInteger(pip)||pip<0||pip>digits))throw Error('Dimensione pip non disponibile');
+ const factor=input.unit==='EUR'?conversion/(volume/100):10**-pip;
+ if(!(factor>0&&Number.isFinite(factor)))throw Error('Conversione non disponibile');
+ const encode=v=>Math.floor(v*factor*100000/step+1e-7)*step;
+ const sl=encode(input.sl),tp=encode(input.tp);
+ if(!Number.isSafeInteger(sl)||!Number.isSafeInteger(tp)||sl<step||tp<step)throw Error('SL o TP troppo stretti per il tick');
+ const mode=field(info,['distanceSetIn']);
+ for(const [key,dist] of [['slDistance',sl/100000],['tpDistance',tp/100000]]){
+  const min=n(field(info,[key]));
+  if(min>0&&(mode!=null&&Number(mode)!==1))throw Error('Minimo broker espresso in unità non verificate');
+  if(min>0&&dist+1e-10<min*10**-digits)throw Error(key+': distanza inferiore al minimo broker');
+ }
+ if(sl/100000<=spread)throw Error('SL non supera lo spread attuale');
+ const stop=entry+(side==='BUY'?-1:1)*sl/100000,target=entry+(side==='BUY'?1:-1)*tp/100000;
+ if(!(stop>0&&target>0))throw Error('Prezzi SL/TP non validi');
+ return {sl,tp,stop,target,digits};
+}
+async function prepareTrade(side){
+ if(tradeBusy||tradePreparing||getTradeHold()||!chartState||!app.connected)return;
+ const c=chartState,token=++tradeGeneration;tradeDraft=null;tradePreparing=true;$('tradeReview').hidden=true;$('tradeAck').checked=false;tradeGate();
+ try{
+  const input=tradeInput(),symbol=app.symbols.find(s=>symbolId(s)===c.id);
+  if(!symbol||symbolName(symbol)!==c.name)throw Error('Simbolo broker non corrispondente al grafico');
+  if(typeof SDK.createNewOrder!=='function')throw Error('Trading non disponibile nel client');
+  tradeFeedback('Verifica contratto e Bid/Ask di '+c.name+'…');
+  const [info,q]=await Promise.all([symbolDetails(c.id),ensureTradeQuote(c.id)]);
+  if(n(field(info,['symbolId']))!==c.id)throw Error('ID contratto non corrispondente');
+  checkBrokerTradingMode(info,c.name);
+  if(side==='SELL'&&field(info,['enableShortSelling'])===false)throw Error('SELL non consentito');
+  const volume=lotVolume(input.lot,info);
+  let currency=null,conversion=1;
+  if(input.unit==='EUR'){
+   currency=resolveQuoteCurrency(c.name,c.id,info,app.symbols).currency;
+   tradeFeedback('Verifica cambio EUR/'+currency+'…');
+   conversion=await eurToQuote(currency);
+  }
+  const live=await ensureTradeQuote(c.id),entry=side==='BUY'?live.ask:live.bid;
+  const levels=protectionDistances(info,volume,input,conversion,entry,side,live.ask-live.bid);
+  if(token!==tradeGeneration||chartState?.id!==c.id)return;
+  tradeDraft={id:c.id,name:c.name,side,input,volume,info,currency,conversion,entry,levels,created:Date.now()};
+  const f=x=>x.toFixed(levels.digits);
+  $('tradeReviewText').textContent=side+' '+c.name+' · ID '+c.id+'\nLotto: '+input.lot+' · Volume broker: '+volume+'\nIngresso indicativo: '+f(entry)+'\nSL indicativo: '+f(levels.stop)+' · TP indicativo: '+f(levels.target)+'\n'+(input.unit==='EUR'?'Importi lordi stimati: SL €'+(volume/100*levels.sl/100000/conversion).toFixed(2)+' · TP €'+(volume/100*levels.tp/100000/conversion).toFixed(2):'Distanze: SL '+input.sl+' pips · TP '+input.tp+' pips')+'\nEsclusi commissioni, swap e slippage. Protezioni relative al fill reale.';
+  $('tradeReview').hidden=false;tradeFeedback('Controlla il ticket. Nessun ordine ancora inviato.');
+ }catch(ex){if(token===tradeGeneration)tradeFeedback(errorText(ex))}
+ finally{if(token===tradeGeneration){tradePreparing=false;tradeGate()}}
+}
+async function sendTrade(){
+ const d=tradeDraft;if(!d||tradeBusy||tradePreparing||getTradeHold()||!$('tradeAck').checked)return;
+ tradeBusy=true;tradeGate();let transmitted=false,clientOrderId=null;
+ try{
+  if(Date.now()-d.created>45000||chartState?.id!==d.id||chartState?.name!==d.name)throw Error('Ticket scaduto o simbolo cambiato. Preparalo di nuovo.');
+  const input=tradeInput();if(JSON.stringify(input)!==JSON.stringify(d.input))throw Error('Parametri cambiati: prepara di nuovo il ticket');
+  const q=await ensureTradeQuote(d.id),entry=d.side==='BUY'?q.ask:q.bid;
+  if(Math.abs(entry-d.entry)>d.levels.sl/100000*.25)throw Error('Prezzo cambiato: ricontrolla il ticket');
+  if(q.ask-q.bid>=d.levels.sl/100000)throw Error('Spread troppo elevato');
+  if(d.currency){const fx=await eurToQuote(d.currency);if(Math.abs(fx/d.conversion-1)>.01)throw Error('Cambio variato: prepara di nuovo il ticket')}
+  const freshBid=sidePrice(d.id,'bid'),freshAsk=sidePrice(d.id,'ask');
+  if(freshBid===null||freshAsk===null||freshAsk<freshBid)throw Error('Prezzi non più recenti');
+  const freshEntry=d.side==='BUY'?freshAsk:freshBid;
+  if(Math.abs(freshEntry-d.entry)>d.levels.sl/100000*.25||freshAsk-freshBid>=d.levels.sl/100000)throw Error('Prezzo o spread variato: ricontrolla il ticket');
+  if(Date.now()-d.created>45000)throw Error('Ticket scaduto: prepara di nuovo');
+  clientOrderId='LMVA'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+  const payload={symbolId:d.id,orderType:SDK.ServerInterfaces?.ProtoOrderType?.MARKET??1,tradeSide:SDK.ServerInterfaces?.ProtoTradeSide?.[d.side]??(d.side==='BUY'?1:2),volume:d.volume,relativeStopLoss:d.levels.sl,relativeTakeProfit:d.levels.tp,trailingStopLoss:false,label:'LM_VALUE_AREA',comment:'LM VA manual',clientOrderId};
+  saveTradeHold({name:d.name,clientOrderId,at:Date.now()});
+  tradeFeedback('Invio '+d.side+' '+d.name+' · '+clientOrderId+'…');
+  transmitted=true;
+  const result=await firstValueFrom(SDK.createNewOrder(app.adapter,payload).pipe(take(1),timeout({first:15000})));
+  const out=interpretOrderResponse(result);
+  tradeFeedback('Richiesta '+d.name+' · '+clientOrderId+' · '+out.status+(out.reason?' · '+out.reason:'')+'. Controlla in cTrader esecuzione, SL e TP effettivi prima di sbloccare. Una risposta non equivale a protezioni confermate.');
+ }catch(ex){tradeFeedback((transmitted?'Esito incerto: NON ripetere l’ordine. Verifica Posizioni e Ordini. ':'Ordine non inviato: ')+errorText(ex))}
+ finally{tradeBusy=false;clearTradeDraft();tradeGate()}
+}
+$('tradeBuy').onclick=()=>void prepareTrade('BUY');
+$('tradeSell').onclick=()=>void prepareTrade('SELL');
+$('tradeConfirm').onclick=()=>void sendTrade();
+$('tradeCancel').onclick=()=>{clearTradeDraft();tradeFeedback('Ticket annullato. Nessun nuovo ordine inviato.')};
+$('tradeAck').onchange=tradeGate;
+for(const id of ['tradeLot','tradeSL','tradeTP','tradeUnit'])$(id).addEventListener('input',()=>{
+ if(!tradeBusy)clearTradeDraft();
+ const unit=$('tradeUnit').value==='EUR'?'€':'pips';
+ $('tradeSlLabel').firstChild.textContent='SL ('+unit+')';$('tradeTpLabel').firstChild.textContent='TP ('+unit+')';
+});
+$('tradeUnlock').onclick=()=>{if(!tradeBusy&&getTradeHold()){clearTradeHold();tradeFeedback('Sbloccato dopo verifica manuale.');tradeGate()}};
+setInterval(()=>{if(chartState&&!$('vaChart').hidden){paintTradeQuote();tradeGate()}},2000);
 
 let lastNative=null,nativeInFlight=false;
 // SDK 2.x is loaded only for a native chart request. Existing market-data engine stays unchanged.
@@ -427,7 +729,7 @@ $('chartClose').onclick=closeChart;
 $('chartNative').onclick=openNativeInfo;
 $('chartNativeInfo').onclick=()=>{if(chartState)void navigateNative(chartState.id,'filter','chartNativeNote')};
 $('nativeFallback').onclick=()=>{if(lastNative)void navigateNative(lastNative.id,'filter')};
-$('nativeRefresh').onclick=()=>{const u=new URL(window.location.href);u.searchParams.set('v','153');u.searchParams.set('_reload',String(Date.now()));window.location.replace(u.href)};
+$('nativeRefresh').onclick=()=>{const u=new URL(window.location.href);u.searchParams.set('v','154');u.searchParams.set('_reload',String(Date.now()));window.location.replace(u.href)};
 $('chartReload').onclick=()=>{const c=chartState;if(c)void openChart(c.id,c.name,c.tf,true)};
 $('chartFrames').addEventListener('click',ev=>{const b=ev.target.closest('[data-chart-tf]'),c=chartState;if(b&&c)void openChart(c.id,c.name,b.dataset.chartTf)});
 document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&!$('vaChart').hidden)closeChart()});
